@@ -7,7 +7,7 @@ Department of Computer Science and Engineering | Regulations R2024
 **Authors:** Rhea Sankar (3122245001123), Rohan Amudhala (3122245001124)
 
 ## Overview
-
+  
 This repository contains an end-to-end NLP pipeline built around the **NLTK Movie Reviews corpus** (2,000 documents, balanced positive/negative sentiment). The same dataset is carried through every stage — dataset analysis, text normalization, n-gram language modelling, POS tagging, syntactic parsing, lexical semantics, and vector semantics — so each stage's output feeds the next.
 
 All experiments use a fixed random seed (`42`) for reproducibility. The pipeline is implemented as a single Google Colab notebook (`NLPTheory.ipynb`), organized into 20 cells corresponding to the report's sections.
