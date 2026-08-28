@@ -68,7 +68,7 @@ nltk.download('universal_tagset')
 nltk.download('treebank')
 nltk.download('wordnet')
 nltk.download('omw-1.4')
-nltk.download('movie_reviews')
+nltk.download('movie_reviews')    
 ```
 
 ### 4. Run the notebook
